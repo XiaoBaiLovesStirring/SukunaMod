@@ -1,0 +1,62 @@
+{
+  "Name": "咒术回战 · 宿傩与五条悟术式系统",
+  "Version": "1.1.0",
+  "ApiVersion": "1.9.6",
+  "Description": "独立咒术模组（不依赖 SteveModelMod）：宿傩（20根手指觉醒/解·捌·连续斩·网格斩·空间斩100%真实伤害·伏魔御厨子20点/秒）与现代最强·五条悟（六眼觉醒、苍/赫/茈/无下限三段、无量空处30秒半球结界+AI丢失40秒、领域对抗与30秒超级熔断）；洗白果可立即洗净身份与进度并恢复原版属性；双方统一120点血量、8点抗性、反转术式+10点/秒并净化负面状态。",
+  "ScVersion": "2.4.0.0",
+  "LoadOrder": 10060,
+  "NonPersistentMod": true,
+  "GameplayImpactLevel": "Significant",
+  "Link": "https://gitee.com/SC-SPM/SurvivalcraftApi",
+  "Author": "SukunaMod",
+  "PackageName": "scsukuna",
+  "Dependencies": {},
+  "Settings": [
+    {
+      "Id": "SukunaKeyGroup",
+      "Name": "[Sukuna/Settings/Group:1]",
+      "Title": "[Sukuna/Settings/Group:2]",
+      "Items": [
+        {
+          "Id": "KeySwitch",
+          "Name": "[Sukuna/Settings/Group:3]",
+          "Description": "独立咒术模组（不依赖 SteveModelMod）：宿傩（20根手指觉醒/解·捌·连续斩·网格斩·空间斩100%真实伤害·伏魔御厨子20点/秒）与现代最强·五条悟（六眼觉醒、苍/赫/茈/无下限三段、无量空处30秒半球结界+AI丢失40秒、领域对抗与30秒超级熔断）；洗白果可立即洗净身份与进度并恢复原版属性；双方统一120点血量、8点抗性、反转术式+10点/秒并净化负面状态。",
+          "Type": "string",
+          "Default": "C",
+          "Widget": "Game.SukunaKeySettingWidget"
+        },
+        {
+          "Id": "KeyCast",
+          "Name": "[Sukuna/Settings/Group:5]",
+          "Description": "独立咒术模组（不依赖 SteveModelMod）：宿傩（20根手指觉醒/解·捌·连续斩·网格斩·空间斩100%真实伤害·伏魔御厨子20点/秒）与现代最强·五条悟（六眼觉醒、苍/赫/茈/无下限三段、无量空处30秒半球结界+AI丢失40秒、领域对抗与30秒超级熔断）；洗白果可立即洗净身份与进度并恢复原版属性；双方统一120点血量、8点抗性、反转术式+10点/秒并净化负面状态。",
+          "Type": "string",
+          "Default": "B",
+          "Widget": "Game.SukunaKeySettingWidget"
+        },
+        {
+          "Id": "KeyDomain",
+          "Name": "[Sukuna/Settings/Group:7]",
+          "Description": "独立咒术模组（不依赖 SteveModelMod）：宿傩（20根手指觉醒/解·捌·连续斩·网格斩·空间斩100%真实伤害·伏魔御厨子20点/秒）与现代最强·五条悟（六眼觉醒、苍/赫/茈/无下限三段、无量空处30秒半球结界+AI丢失40秒、领域对抗与30秒超级熔断）；洗白果可立即洗净身份与进度并恢复原版属性；双方统一120点血量、8点抗性、反转术式+10点/秒并净化负面状态。",
+          "Type": "string",
+          "Default": "V",
+          "Widget": "Game.SukunaKeySettingWidget"
+        }
+      ]
+    },
+    {
+      "Id": "SukunaDestructionGroup",
+      "Name": "[Sukuna/Settings/DestructionGroup:1]",
+      "Title": "[Sukuna/Settings/DestructionGroup:2]",
+      "Items": [
+        {
+          "Id": "AllowBlockDestruction",
+          "Name": "[Sukuna/Settings/DestructionGroup:3]",
+          "Description": "独立咒术模组（不依赖 SteveModelMod）：宿傩（20根手指觉醒/解·捌·连续斩·网格斩·空间斩100%真实伤害·伏魔御厨子20点/秒）与现代最强·五条悟（六眼觉醒、苍/赫/茈/无下限三段、无量空处30秒半球结界+AI丢失40秒、领域对抗与30秒超级熔断）；洗白果可立即洗净身份与进度并恢复原版属性；双方统一120点血量、8点抗性、反转术式+10点/秒并净化负面状态。",
+          "Type": "bool",
+          "Default": true,
+          "Widget": "BoolButtonSettingWidget"
+        }
+      ]
+    }
+  ]
+}

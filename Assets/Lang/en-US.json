@@ -1,0 +1,22 @@
+{
+  "Sukuna": {
+    "Settings": {
+      "Group": {
+        "1": "Sukuna Technique Keybinds",
+        "2": "Customize Sukuna hotkeys (click to cycle, conflicts skipped, saved across restarts)",
+        "3": "Switch Technique Key",
+        "4": "Cycle the 6 techniques. Default C; click to rebind, HUD updates automatically.",
+        "5": "Cast Technique Key",
+        "6": "Spend curse energy to cast selected technique. Default B.",
+        "7": "Domain Expansion Key",
+        "8": "Spend 450 curse energy to expand Malevolent Shrine. Default V."
+      },
+      "DestructionGroup": {
+        "1": "Technique Block Destruction",
+        "2": "Allow technique block destruction (ON: only World Cut / Grid Slash / Domain remove blocks; OFF: no technique or melee removes blocks)",
+        "3": "Allow Block Destruction",
+        "4": "ON: only World Cut, Grid Slash and Domain Expansion can destroy blocks; Cleave, Dismantle, rapid slashes and melee never destroy blocks (damage and effects kept). OFF: all techniques and attacks stop destroying blocks."
+      }
+    }
+  }
+}
